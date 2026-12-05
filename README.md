@@ -58,21 +58,21 @@ python bot.py
 
 ## Bot Commands
 Command	Purpose:
-/start -	Register, provide consent and begin using the bot
-/study -	Start a study session with movement reminders
-/stop	- Stop the current study session
-/interval -	Change the reminder interval
-/tip - Receive a health or movement tip
-/stats -	View personal activity statistics
-/challenge -	View or join the current challenge
-/nickname	- Set a display nickname
-/creategroup -	Create a group
-/joingroup	- Join an existing group
-/leavegroup	- Leave the current group
-/leaderboard	- View group progress
-/sharetip	- Submit a community tip
-/tips	- View approved community tips
-/feedback -	Submit feedback
+/start -	Register, provide consent and begin using the bot\
+/study -	Start a study session with movement reminders\
+/stop	- Stop the current study session\
+/interval -	Change the reminder interval\
+/tip - Receive a health or movement tip\
+/stats -	View personal activity statistics\
+/challenge -	View or join the current challenge\
+/nickname	- Set a display nickname\
+/creategroup -	Create a group\
+/joingroup	- Join an existing group\
+/leavegroup	- Leave the current group\
+/leaderboard	- View group progress\
+/sharetip	- Submit a community tip\
+/tips	- View approved community tips\
+/feedback -	Submit feedback\
 /help	- Display the available commands
 
 ## Privacy
