@@ -1,4 +1,4 @@
-# StandUp Buddy — Kaki Break
+# Kaki Break
 
 StandUp Buddy, also known as **Kaki Break**, is a Telegram bot designed to help students reduce prolonged sitting while studying.
 
